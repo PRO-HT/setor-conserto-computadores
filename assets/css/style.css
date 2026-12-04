@@ -26,6 +26,7 @@ button { font: inherit; }
 .brand { font-family: "Space Grotesk"; font-size: 15px; font-weight: 600; left: 50%; position: absolute; transform: translateX(-50%); }
 .site-header { justify-content: flex-end; }
 .site-header.header-hidden { transform: translateY(-100%); }
+.back-home { font-size: 13px; left: 5vw; min-height: 40px; padding: 9px 14px; position: absolute; }
 .brand-mark { border: 1px solid var(--accent); border-radius: 8px; color: var(--accent); font-family: monospace; font-size: 14px; padding: 5px 7px; }
 .main-nav { align-items: center; display: flex; gap: 26px; }
 .main-nav > a { color: var(--muted); font-size: 13px; font-weight: 600; }
@@ -131,7 +132,8 @@ footer { border-top: 1px solid var(--line); color: var(--muted); display: flex; 
 @media (max-width: 600px) {
     html { -webkit-text-size-adjust: 100%; }
     .site-header { height: 68px; padding-inline: 16px; }
-    .brand { left: 16px; max-width: calc(100% - 68px); text-align: left; transform: none; }
+    .back-home { font-size: 12px; left: 16px; padding-inline: 10px; }
+    .brand { left: 100px; max-width: calc(100% - 148px); text-align: left; transform: none; }
     .brand span { font-size: 13px; line-height: 1.2; }
     .main-nav { top: 68px; }
     .menu-toggle span { margin: 5px 0; }
